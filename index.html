@@ -4,7 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anna Innovation – Vaxning Malmö</title>
-<meta name="description" content="Professionell brasiliansk vaxning i Malmö. Certifierad specialist med 7 års erfarenhet. Betyg 5.0 · 570 recensioner. Boka online via Bokadirekt.">
+<meta name="description" content="Brasiliansk vaxning i Malmö från 599 kr. Certifierad specialist med 7+ års erfarenhet, betyg 5.0 av 676 omdömen. Öppet alla dagar 10–18. Boka online via Bokadirekt.">
+<meta name="theme-color" content="#C8747A">
+<link rel="canonical" href="https://annainnovation.se/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Anna Innovation – Vaxning Malmö">
+<meta property="og:description" content="Brasiliansk vaxning från 599 kr · Betyg 5.0 av 676 omdömen · Amiralsgatan 87F, Malmö">
+<meta property="og:url" content="https://annainnovation.se/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23C8747A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Anna Innovation – Vaxning Malmö","url":"https://annainnovation.se/","telephone":"+46704828033","email":"gshneltser@hotmail.com","priceRange":"199–2499 kr",
+"address":{"@type":"PostalAddress","streetAddress":"Amiralsgatan 87F","postalCode":"214 37","addressLocality":"Malmö","addressCountry":"SE"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"18:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.97","bestRating":"5","reviewCount":"676"},
+"sameAs":["https://www.instagram.com/shneltseranna/","https://www.bokadirekt.se/places/anna-vaxning-malmo-52639"]}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -198,6 +215,33 @@ footer p{color:rgba(255,255,255,0.4);font-size:13px}
 footer a{color:rgba(255,255,255,0.4);text-decoration:none;transition:color .2s}
 footer a:hover{color:var(--rose)}
 
+/* EXTRAS */
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-cta{background:var(--rose);color:#fff;font-size:13px;font-weight:700;padding:9px 20px;border-radius:30px;text-decoration:none;letter-spacing:.03em;transition:background .2s}
+.nav-cta:hover{background:var(--rose-d)}
+.hamburger{background:none;border:none}
+.hero{background:radial-gradient(ellipse at top,var(--rose-l) 0%,var(--white) 60%)}
+.services-grid.four{grid-template-columns:repeat(2,1fr)}
+.service-card{display:block;text-decoration:none}
+.sc-link{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--rose);letter-spacing:.03em}
+.service-card.featured .sc-link{color:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.why{text-align:center;padding:8px 12px}
+.why-i{font-size:22px;color:var(--rose);margin-bottom:8px}
+.why h3{font-family:var(--ff-d);font-size:19px;font-weight:600;color:var(--dark);margin-bottom:4px}
+.why p{font-size:14px;color:var(--mid);font-weight:300;line-height:1.6}
+.price-tabs{overflow-x:auto;scrollbar-width:none}
+.price-tabs::-webkit-scrollbar{display:none}
+.price-tab{white-space:nowrap;min-width:max-content}
+a.price-item{text-decoration:none;padding:14px 12px;margin:0 -12px;border-radius:8px;transition:background .15s}
+a.price-item:hover{background:var(--rose-l)}
+.pi-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--rose);color:#fff;padding:2px 8px;border-radius:10px;margin-left:8px;vertical-align:2px}
+.faq-q{width:100%;background:none;border:none;text-align:left;font-family:var(--ff-b);padding:0}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+
 /* MOBILE */
 @media(max-width:640px){
   nav{padding:0 20px}
@@ -208,7 +252,11 @@ footer a:hover{color:var(--rose)}
   .hero{padding:48px 20px 40px;padding-bottom:80px}
   .hero h1{font-size:38px}
   section{padding:48px 20px}
-  .services-grid,.about-layout,.contact-grid,.innan-grid{grid-template-columns:1fr}
+  .services-grid,.services-grid.four,.about-layout,.contact-grid,.innan-grid,.why-grid{grid-template-columns:1fr}
+  .nav-cta{display:none}
+  .price-tabs{gap:2px}
+  .price-tab{padding:10px 14px}
+  footer{padding-bottom:96px}
   .hero-meta{flex-direction:column;align-items:center;gap:8px}
   .hero-meta-item{border-right:none}
   .cta-strip{padding:48px 20px}
@@ -223,7 +271,7 @@ footer a:hover{color:var(--rose)}
 </head>
 <body>
 
-<a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="float-cta">Boka tid →</a>
+<a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="float-cta" target="_blank" rel="noopener">Boka tid →</a>
 
 <nav>
   <a href="#" class="nav-brand">Anna <span>Innovation</span></a>
@@ -232,10 +280,14 @@ footer a:hover{color:var(--rose)}
     <li><a href="#priser">Priser</a></li>
     <li><a href="#om">Om Anna</a></li>
     <li><a href="#recensioner">Recensioner</a></li>
+    <li><a href="#faq">Frågor</a></li>
     <li><a href="#kontakt">Kontakt</a></li>
   </ul>
-  <div class="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
+  <div class="nav-right">
+    <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="nav-cta" target="_blank" rel="noopener">Boka tid</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Öppna meny" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 
@@ -243,20 +295,20 @@ footer a:hover{color:var(--rose)}
 <div class="hero">
   <div class="hero-tag">Vaxning · Malmö</div>
   <h1>Mjuk hud,<br><em>utan ansträngning</em></h1>
-  <p class="hero-lead">Certifierad specialist med 7 års erfarenhet. Professionell brasiliansk vaxning i hjärtat av Malmö — i en trygg och välkomnande miljö.</p>
+  <p class="hero-lead">Certifierad specialist med över 7 års erfarenhet. Professionell brasiliansk vaxning i hjärtat av Malmö — i en trygg och välkomnande miljö.</p>
   <div class="hero-stars">
     <div class="s">★★★★★</div>
     <strong>5.0</strong>
-    <span>· 570 recensioner på Bokadirekt</span>
+    <span>· 676 omdömen på Bokadirekt</span>
   </div>
   <div class="btn-row">
-    <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="btn">Boka tid</a>
+    <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="btn" target="_blank" rel="noopener">Boka tid</a>
     <a href="#priser" class="btn btn-ghost">Se priser</a>
   </div>
   <div class="hero-meta">
     <div class="hero-meta-item"><span class="dot"></span>Amiralsgatan 87F, Malmö</div>
-    <div class="hero-meta-item"><span class="dot"></span>Mån–Sön 10:00–18:00</div>
-    <div class="hero-meta-item"><span class="dot"></span>Enkel bokning online</div>
+    <div class="hero-meta-item"><span class="dot"></span>Öppet alla dagar 10–18</div>
+    <div class="hero-meta-item"><span class="dot"></span>Brasiliansk från 599 kr</div>
   </div>
 </div>
 
@@ -266,22 +318,43 @@ footer a:hover{color:var(--rose)}
     <div class="sec-label">Behandlingar</div>
     <div class="sec-title">Välj din behandling</div>
     <div class="sec-sub">Skonsamma tekniker med professionella resultat — anpassat just för dig</div>
-    <div class="services-grid">
-      <div class="service-card featured">
+    <div class="services-grid four">
+      <a class="service-card featured" href="#priser" data-tab="braz">
         <div class="sc-icon">✦</div>
-        <div class="sc-name">Brasiliansk Vaxning</div>
+        <div class="sc-name">Brasiliansk vaxning</div>
         <div class="sc-price">från 599 kr</div>
         <div class="sc-desc">Skonsam och effektiv metod med Italwax. Håret växer ut allt glesare för varje behandling — du ser och känner skillnaden direkt.</div>
-      </div>
-      <div class="service-card">
+        <span class="sc-link">Se priser →</span>
+      </a>
+      <a class="service-card" href="#priser" data-tab="paket">
         <div class="sc-icon">◎</div>
-        <div class="sc-name">Kombinationspaket</div>
-        <div class="sc-price">från 699 kr</div>
-        <div class="sc-desc">Kombinera brasiliansk vaxning med armhålor, ben, armar eller mage. Spara tid och pengar — perfekt för dig som vill behandla flera områden på en gång.</div>
-      </div>
+        <div class="sc-name">Paket &amp; kombinationer</div>
+        <div class="sc-price">från 950 kr</div>
+        <div class="sc-desc">Brasiliansk vaxning tillsammans med armhålor, ben, armar, rumpa eller mage. Spara tid och pengar — eller välj helkroppspaketet.</div>
+        <span class="sc-link">Se paket →</span>
+      </a>
+      <a class="service-card" href="#priser" data-tab="kropp">
+        <div class="sc-icon">❋</div>
+        <div class="sc-name">Kroppsvaxning</div>
+        <div class="sc-price">från 200 kr</div>
+        <div class="sc-desc">Armhålor, armar, ben, bikinilinje, rumpa och rygg — enskilt eller i kombination. Snabbt, noggrant och med långvarigt resultat.</div>
+        <span class="sc-link">Se priser →</span>
+      </a>
+      <a class="service-card" href="#priser" data-tab="ansikte">
+        <div class="sc-icon">◌</div>
+        <div class="sc-name">Ansiktsvaxning</div>
+        <div class="sc-price">från 199 kr</div>
+        <div class="sc-desc">Överläpp, haka, polisonger och näsa. En snabb behandling på 15–30 minuter för en jämn och fräsch hy.</div>
+        <span class="sc-link">Se priser →</span>
+      </a>
     </div>
     <div style="text-align:center">
-      <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="btn">Visa alla tjänster och boka →</a>
+      <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="btn" target="_blank" rel="noopener">Boka på Bokadirekt →</a>
+    </div>
+    <div class="why-grid">
+      <div class="why"><div class="why-i">❀</div><h3>Skonsam behandling</h3><p>En mjuk och smidig upplevelse med fokus på din huds välmående och komfort.</p></div>
+      <div class="why"><div class="why-i">✧</div><h3>Hög kvalitet</h3><p>Endast skonsamma produkter som vårdar och lugnar huden — som Italwax.</p></div>
+      <div class="why"><div class="why-i">♡</div><h3>Personligt bemötande</h3><p>Din trygghet och bekvämlighet står alltid i centrum.</p></div>
     </div>
   </div>
 </section>
@@ -333,12 +406,12 @@ footer a:hover{color:var(--rose)}
           </div>
           <div class="stat">
             <div class="stat-num">5.0 ★</div>
-            <div class="stat-lbl">570 recensioner</div>
+            <div class="stat-lbl">676 omdömen på Bokadirekt</div>
           </div>
         </div>
       </div>
       <div class="about-photo-box">
-        <img class="about-photo" src="data:image/jpeg;base64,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" alt="Anna – Vaxterapeut">
+        <img class="about-photo" alt="Anna, vaxterapeut i Malmö" src="data:image/jpeg;base64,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" alt="Anna – Vaxterapeut">
         <div class="photo-caption">
           <strong>Anna</strong>
           <span>Vaxterapeut &amp; Laserbehandlare</span>
@@ -357,51 +430,66 @@ footer a:hover{color:var(--rose)}
   <div class="si">
     <div class="sec-label">Prislista</div>
     <div class="sec-title">Priser</div>
-    <div class="sec-sub">Alla priser inkl. moms · Välj kategori nedan</div>
-    <div class="price-tabs">
-      <button class="price-tab active" onclick="showTab('braz',this)">Brasiliansk</button>
-      <button class="price-tab" onclick="showTab('vax',this)">Vaxning</button>
-      <button class="price-tab" onclick="showTab('paket',this)">Kombinationer</button>
+    <div class="sec-sub">Aktuella priser från Bokadirekt · inkl. moms · Tryck på en behandling för att boka</div>
+    <div class="price-tabs" role="tablist">
+      <button class="price-tab active" role="tab" aria-selected="true" onclick="showTab('braz',this)">Brasiliansk</button>
+      <button class="price-tab" role="tab" aria-selected="false" onclick="showTab('paket',this)">Paket</button>
+      <button class="price-tab" role="tab" aria-selected="false" onclick="showTab('kropp',this)">Kropp</button>
+      <button class="price-tab" role="tab" aria-selected="false" onclick="showTab('ansikte',this)">Ansikte</button>
     </div>
-    <div id="tab-braz" class="price-section active">
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning</div><div class="pi-detail">60 min</div></div><div class="pi-price">599 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + bikinilinje</div><div class="pi-detail">60 min</div></div><div class="pi-price">750 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + baksida lår</div><div class="pi-detail">60 min</div></div><div class="pi-price">799 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + halva ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">950 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + hela ben</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 299 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + baksida lår + hela rumpa</div><div class="pi-detail">60 min</div></div><div class="pi-price">1 100 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + hela rumpa + halva ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">1 200 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + hela armar</div><div class="pi-detail">60 min</div></div><div class="pi-price">900 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela mage</div><div class="pi-detail">60 min</div></div><div class="pi-price">950 kr</div></div>
+    <div id="tab-braz" class="price-section active" role="tabpanel">
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning <span class="pi-tag">Bas</span></div><div class="pi-detail">45 min</div></div><div class="pi-price">599 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor <span class="pi-tag">Populär</span></div><div class="pi-detail">45 min</div></div><div class="pi-price">699 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + baksida lår</div><div class="pi-detail">45 min</div></div><div class="pi-price">799 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela rumpa</div><div class="pi-detail">45 min</div></div><div class="pi-price">850 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + baksida lår</div><div class="pi-detail">45 min</div></div><div class="pi-price">899 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela armar</div><div class="pi-detail">60 min</div></div><div class="pi-price">950 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + mage</div><div class="pi-detail">45 min</div></div><div class="pi-price">950 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + halva ben</div><div class="pi-detail">45 min</div></div><div class="pi-price">950 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + baksida lår + hela rumpa</div><div class="pi-detail">45 min</div></div><div class="pi-price">999 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela rumpa + halva ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">1 200 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela ben</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 250 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela ben + hela rumpa</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 550 kr</div></a>
     </div>
-    <div id="tab-vax" class="price-section">
-      <div class="price-item"><div><div class="pi-name">Vaxning – armhålor</div><div class="pi-detail">30 min · med Italwax</div></div><div class="pi-price">199 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – bikinilinje</div><div class="pi-detail">30 min</div></div><div class="pi-price">450 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – bikinilinje + armhålor</div><div class="pi-detail">30 min</div></div><div class="pi-price">599 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – halva armar</div><div class="pi-detail">30 min · med Italwax</div></div><div class="pi-price">250 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – hela armar</div><div class="pi-detail">30 min</div></div><div class="pi-price">350 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – halva ben</div><div class="pi-detail">30 min</div></div><div class="pi-price">350 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – hela ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">699 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – hela rumpa</div><div class="pi-detail">30 min</div></div><div class="pi-price">299 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – hela rygg (kvinna)</div><div class="pi-detail">30 min</div></div><div class="pi-price">499 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – låren baksida</div><div class="pi-detail">30 min</div></div><div class="pi-price">200 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – överläpp + haka</div><div class="pi-detail">30 min</div></div><div class="pi-price">299 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Vaxning – överläpp + haka + polisonger</div><div class="pi-detail">30 min</div></div><div class="pi-price">399 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Hela ben + bikinilinje</div><div class="pi-detail">60 min</div></div><div class="pi-price">999 kr</div></div>
+    <div id="tab-paket" class="price-section" role="tabpanel">
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela armar</div><div class="pi-detail">60 min</div></div><div class="pi-price">950 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + halva ben</div><div class="pi-detail">45 min</div></div><div class="pi-price">999 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 299–1 350 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + halva ben + halva armar</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 299 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + halva ben + hela armar</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 350 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela armar + hela ben</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 650 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben + armar</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 699 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben + hela rumpa</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 699 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela ben + hela rumpa + hela armar</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 999 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben + armar + hela rumpa</div><div class="pi-detail">150 min</div></div><div class="pi-price">1 999 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor, hela ben, armar, hela rumpa, mage</div><div class="pi-detail">150 min</div></div><div class="pi-price">2 199 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + hela ben, armar, hela rumpa, hela ryggen</div><div class="pi-detail">150 min</div></div><div class="pi-price">2 499 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Brasiliansk vaxning + armhålor, hela ben, armar, hela rumpa, ryggen, maglinjen <span class="pi-tag">Helkropp</span></div><div class="pi-detail">150 min</div></div><div class="pi-price">2 499 kr</div></a>
     </div>
-    <div id="tab-paket" class="price-section">
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor</div><div class="pi-detail">60 min · Erbjudande</div></div><div class="pi-price">699 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + halva ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">999 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben</div><div class="pi-detail">75–90 min</div></div><div class="pi-price">1 299–1 350 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela armar</div><div class="pi-detail">60 min</div></div><div class="pi-price">999 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben + armar</div><div class="pi-detail">150 min</div></div><div class="pi-price">1 699 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk vaxning + armhålor + hela ben + hela rumpa</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 699 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk + armhålor + halva ben + halva armar</div><div class="pi-detail">120 min</div></div><div class="pi-price">1 399 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Bikinilinje + armhålor + halva ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">899 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Bikinilinje + armhålor + hela ben</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 200 kr</div></div>
-      <div class="price-item"><div><div class="pi-name">Brasiliansk, armhålor, hela ben, armar, rumpa, rygg, mage</div><div class="pi-detail">160 min · Fullständigt paket</div></div><div class="pi-price">2 499 kr</div></div>
+    <div id="tab-kropp" class="price-section" role="tabpanel">
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Armhålor</div><div class="pi-detail">15 min · med Italwax</div></div><div class="pi-price">200 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Halva armar</div><div class="pi-detail">30 min · med Italwax</div></div><div class="pi-price">250 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Hela armar</div><div class="pi-detail">30 min</div></div><div class="pi-price">350 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Halva ben</div><div class="pi-detail">30 min · med Italwax</div></div><div class="pi-price">350 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Hela ben</div><div class="pi-detail">60 min</div></div><div class="pi-price">699 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Hela rumpa</div><div class="pi-detail">30 min</div></div><div class="pi-price">299 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Rygg (dam)</div><div class="pi-detail">30 min</div></div><div class="pi-price">450 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Bikinilinje</div><div class="pi-detail">30 min</div></div><div class="pi-price">450 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Bikinilinje + armhålor</div><div class="pi-detail">45 min</div></div><div class="pi-price">550 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Halva ben + bikinilinje</div><div class="pi-detail">45 min · med Italwax</div></div><div class="pi-price">750 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Bikinilinje + armhålor + halva ben</div><div class="pi-detail">45 min</div></div><div class="pi-price">899 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Hela ben + bikinilinje</div><div class="pi-detail">60 min</div></div><div class="pi-price">995 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Halva ben + hela rumpa + bikinilinje</div><div class="pi-detail">60 min</div></div><div class="pi-price">999 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Bikinilinje + armhålor + hela ben</div><div class="pi-detail">90 min</div></div><div class="pi-price">1 200 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Hela ben + hela rumpa + bikinilinje</div><div class="pi-detail">60 min</div></div><div class="pi-price">1 299 kr</div></a>
     </div>
-    <div class="price-note">Fullständig prislista och bokning finns på <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" style="color:var(--rose-d);font-weight:600">Bokadirekt →</a></div>
+    <div id="tab-ansikte" class="price-section" role="tabpanel">
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Näsa</div><div class="pi-detail">15 min</div></div><div class="pi-price">199 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Polisonger</div><div class="pi-detail">15 min</div></div><div class="pi-price">200 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Överläpp + haka</div><div class="pi-detail">30 min</div></div><div class="pi-price">299 kr</div></a>
+      <a class="price-item" href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" target="_blank" rel="noopener"><div><div class="pi-name">Överläpp + haka + polisonger</div><div class="pi-detail">30 min</div></div><div class="pi-price">399 kr</div></a>
+    </div>
+    <div class="price-note">Priserna är hämtade från Bokadirekt (december 2026). Boka direkt på <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" style="color:var(--rose-d);font-weight:600">Bokadirekt →</a></div>
   </div>
 </section>
 
@@ -417,14 +505,45 @@ footer a:hover{color:var(--rose)}
         <div class="badge-score">5.0</div>
         <div class="badge-right">
           <div class="s">★★★★★</div>
-          <p>570 betyg på Bokadirekt</p>
+          <p>676 omdömen på Bokadirekt</p>
         </div>
       </div>
     </div>
     <div class="carousel-wrap">
       <div class="carousel-track-outer">
         <div class="carousel-track" id="carouselTrack">
-
+      <div class="carousel-slide">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Jättenöjd och så otroligt duktig!"</div>
+        <div class="review-author">
+          <div class="reviewer-avatar">JS</div>
+          <span class="reviewer-name">Julia S.</span>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Snabbt och smärtfritt!"</div>
+        <div class="review-author">
+          <div class="reviewer-avatar">EL</div>
+          <span class="reviewer-name">Emelie L.</span>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Finns ingen som Anna. Hon gör den bästa vaxningen. Inte ett hårstrå är kvar efter behandlingen."</div>
+        <div class="review-author">
+          <div class="reviewer-avatar">LA</div>
+          <span class="reviewer-name">Louise A.</span>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Guldstjärnor till Anna. Hon är så duktig och trevlig samt gör så fantastiskt arbete. Rekommenderar starkt! 🌸🩷"</div>
+        <div class="review-author">
+          <div class="reviewer-avatar">TA</div>
+          <span class="reviewer-name">Taif A.</span>
+        </div>
+      </div>
       <div class="carousel-slide">
         <div class="review-stars">★★★★★</div>
         <div class="review-text">"Bäst!"</div>
@@ -542,13 +661,13 @@ footer a:hover{color:var(--rose)}
       <div class="carousel-controls">
         <div class="carousel-dots" id="carouselDots"></div>
         <div class="carousel-arrows">
-          <button class="carousel-btn" onclick="carouselMove(-1)">&#8592;</button>
-          <button class="carousel-btn" onclick="carouselMove(1)">&#8594;</button>
+          <button class="carousel-btn" onclick="carouselMove(-1)" aria-label="Föregående">&#8592;</button>
+          <button class="carousel-btn" onclick="carouselMove(1)" aria-label="Nästa">&#8594;</button>
         </div>
       </div>
     </div>
     <div style="text-align:center;margin-top:4px">
-      <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="btn btn-ghost">Läs alla 570 recensioner →</a>
+      <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="btn btn-ghost" target="_blank" rel="noopener">Läs alla 676 omdömen →</a>
     </div>
   </div>
 </section>
@@ -559,24 +678,28 @@ footer a:hover{color:var(--rose)}
     <div class="sec-label">Frågor &amp; svar</div>
     <div class="sec-title">Vanliga frågor</div>
     <div class="sec-sub">Allt du behöver veta inför din behandling</div>
-    <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q">Hur länge håller resultaten? <div class="faq-icon">+</div></div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Vad kostar brasiliansk vaxning? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Brasiliansk vaxning kostar 599 kr (ca 45 min). Lägger du till armhålor blir det 699 kr. Det finns även paket med ben, armar, rumpa och mage — se hela prislistan ovan.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Hur länge håller resultaten? <span class="faq-icon">+</span></button>
       <div class="faq-a">Resultaten håller i 4–6 veckor beroende på din hårväxtcykel. Vid regelbunden vaxning växer håret ut allt glesare och klenare — med tiden slipper du den irriterande stubben helt.</div>
     </div>
-    <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q">Är det värt att vaxa regelbundet? <div class="faq-icon">+</div></div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Är det värt att vaxa regelbundet? <span class="faq-icon">+</span></button>
       <div class="faq-a">Absolut. Regelbunden vaxning förändrar hårstrukturen med tiden — håret växer ut tunnare, glesare och långsammare. De flesta kunder märker stor skillnad redan efter 3–4 behandlingar.</div>
     </div>
-    <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q">Gör det ont? <div class="faq-icon">+</div></div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Gör det ont? <span class="faq-icon">+</span></button>
       <div class="faq-a">Vi använder Italwax — ett premium-vax som är speciellt framtaget för känsliga partier och minimerar obehag. De flesta upplever det som helt hanterbart, och det blir lättare för varje gång du återkommer.</div>
     </div>
-    <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q">Hur bokar jag en tid? <div class="faq-icon">+</div></div>
-      <div class="faq-a">Enklast bokar du via Bokadirekt — välj tjänst, dag och tid som passar dig. Du kan också ringa eller maila Anna direkt om du har frågor eller önskemål.</div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Hur bokar jag en tid? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Enklast bokar du via Bokadirekt — välj tjänst, dag och tid som passar dig. Vi har öppet alla dagar 10:00–18:00. Du kan också ringa eller maila Anna direkt om du har frågor eller önskemål.</div>
     </div>
-    <div class="faq-item" onclick="toggleFaq(this)">
-      <div class="faq-q">Kan jag köpa presentkort? <div class="faq-icon">+</div></div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this.parentElement)" aria-expanded="false">Kan jag köpa presentkort? <span class="faq-icon">+</span></button>
       <div class="faq-a">Ja! Presentkort med valfritt belopp finns att köpa via Bokadirekt. Ett populärt present-alternativ för den som vill ge bort lite välmående.</div>
     </div>
   </div>
@@ -586,7 +709,7 @@ footer a:hover{color:var(--rose)}
 <div class="cta-strip">
   <h2>Redo för mjukare hud?</h2>
   <p>Boka enkelt online — välj din tid på Bokadirekt</p>
-  <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="btn btn-white">Boka tid nu</a>
+  <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="btn btn-white" target="_blank" rel="noopener">Boka tid nu</a>
 </div>
 
 <!-- CONTACT -->
@@ -621,7 +744,7 @@ footer a:hover{color:var(--rose)}
           <div>
             <h4>Presentkort</h4>
             <p>Ge bort en behandling — valfritt belopp</p>
-            <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639" class="btn" style="padding:8px 18px;font-size:13px;display:inline-block">Köp presentkort</a>
+            <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639" class="btn" style="padding:8px 18px;font-size:13px;display:inline-block">Köp presentkort</a>
           </div>
         </div>
       </div>
@@ -649,9 +772,9 @@ footer a:hover{color:var(--rose)}
 
 <footer>
   <div class="footer-inner">
-    <p>© 2026 Anna Innovation · Malmö</p>
+    <p>© <span id="yr">2026</span> Anna Innovation · Amiralsgatan 87F, Malmö</p>
     <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
-      <a href="https://www.bokadirekt.se/places/anna-innovation-vaxning-malmo-52639">Boka via Bokadirekt</a>
+      <a href="https://www.bokadirekt.se/places/anna-vaxning-malmo-52639">Boka via Bokadirekt</a>
       <a href="https://www.instagram.com/shneltseranna/" target="_blank">Instagram</a>
       <a href="mailto:gshneltser@hotmail.com">gshneltser@hotmail.com</a>
     </div>
@@ -675,13 +798,24 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
 // PRICE TABS
 function showTab(name,el){
   document.querySelectorAll('.price-section').forEach(s=>s.classList.remove('active'));
-  document.querySelectorAll('.price-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.price-tab').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-selected','false')});
   document.getElementById('tab-'+name).classList.add('active');
-  el.classList.add('active');
+  el=el||document.querySelector('.price-tab[onclick*="\''+name+'\'"]');
+  if(el){el.classList.add('active');el.setAttribute('aria-selected','true')}
 }
+document.querySelectorAll('.service-card[data-tab]').forEach(c=>c.addEventListener('click',()=>showTab(c.dataset.tab)));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// REVEAL ON SCROLL
+(function(){
+  const els=document.querySelectorAll('.sec-title,.service-card,.innan-card,.why,.about-layout,.contact-card');
+  if(!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  els.forEach(el=>{el.classList.add('reveal');io.observe(el)});
+})();
 
 // FAQ
-function toggleFaq(item){item.classList.toggle('open')}
+function toggleFaq(item){const o=item.classList.toggle('open');item.querySelector('.faq-q').setAttribute('aria-expanded',o)}
 
 // CAROUSEL
 (function(){
